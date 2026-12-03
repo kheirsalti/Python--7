@@ -1,0 +1,7 @@
+line,destination,departure,delay
+S1,Potsdam,08:05,0
+RE1,Magdeburg,08:12,7
+U8,Wittenau,08:18,2
+M10,Hauptbahnhof,08:25,0
+ICE 100,Hamburg,08:40,15
+
